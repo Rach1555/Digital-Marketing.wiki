@@ -1,7 +1,7 @@
 
 **What is Digital Marketing?**
 
-[digital marketing](https://www.javatpoint.com/digital-marketing) or business through digital channels such as search engines, websites, email, social media, mobile apps, etc.
+[digital marketing](https://www.tpointtech.com/digital-marketing-interview-questions-and-answers[text](url)) or business through digital channels such as search engines, websites, email, social media, mobile apps, etc.
 
 **Digital marketing **mainly comprises Search Engine Optimization (SEO), Social Media Optimization (SMO), and Search Engine Marketing (SEM). We can say that it can be divided into three parts SEO, SMO, and SEM.
 
